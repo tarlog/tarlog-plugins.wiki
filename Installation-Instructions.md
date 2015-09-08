@@ -7,4 +7,4 @@
 
 &nbsp;
 
-On MacOS you will need to change the key mapping for increase font from Command+ (plus) to Command= (equal). See http://stackoverflow.com/questions/790720/eclipse-ide-how-to-zoom-in-on-text
+On MacOS you will need to change the key mapping for increase font from ⌘+ (Command plus) to ⌘= (Command equal). See http://stackoverflow.com/questions/790720/eclipse-ide-how-to-zoom-in-on-text
