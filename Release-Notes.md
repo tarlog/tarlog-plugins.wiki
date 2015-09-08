@@ -1,3 +1,5 @@
+[Source](http://code.google.com/p/tarlog-plugins/wiki/ReleaseNotes) by tarlog
+
 ### 1.4.2 Release Notes
 
 * Issue #13 was fixed.
