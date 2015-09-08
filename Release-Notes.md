@@ -2,11 +2,11 @@
 
 ### 1.4.2 Release Notes
 
-* Issue #13 was fixed.
+* [Issue #13](/tarlog/tarlog-plugins/issues/13) was fixed.
 
 ### 1.4.1 Release Notes
 
-* Issue #7 was fixed.
+* [Issue #7](/tarlog/tarlog-plugins/issues/7) was fixed.
 * Some cosmetic changes:
 * * "Open in Windows Explorer" was changed to "Open Explorer"
 * * "Open in Command Prompt" was changed to "Open Shell"
@@ -15,12 +15,12 @@
 
 ### 1.4 Release Notes
 
-* Copy the current path to clipboard (Issue #10)
-* Issue #9 was fixed.
+* Copy the current path to clipboard ([Issue #10](/tarlog/tarlog-plugins/issues/10))
+* [Issue #9](/tarlog/tarlog-plugins/issues/9) was fixed.
 
 ### 1.3.2 Release Notes
 
-* Issue #6 was fixed.
+* [Issue #6](/tarlog/tarlog-plugins/issues/6) was fixed.
 
 ### 1.3.1 Release Notes
 
@@ -32,16 +32,16 @@
 
 ### 1.2.3 Release Notes
 
-* Issue #4 was fixed.
+* [Issue #4](/tarlog/tarlog-plugins/issues/4) was fixed.
 
 ### 1.2.2 Release Notes
 
-* Issue #3 was fixed.
+* [Issue #3](/tarlog/tarlog-plugins/issues/3) was fixed.
 
 ### 1.2.1 Release Notes
 
-* Issue #1 was fixed.
-* Issue #2 was fixed.
+* [Issue #1](/tarlog/tarlog-plugins/issues/1) was fixed.
+* [Issue #2](/tarlog/tarlog-plugins/issues/2) was fixed.
 
 ### 1.2.0 Release Notes
 
