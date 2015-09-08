@@ -1,3 +1,5 @@
+[Source](http://code.google.com/p/tarlog-plugins/wiki/Compatibility)
+
 ### Version 1.4.2
 
 I have actively used the 1.4.2 on the following Eclipse releases:
