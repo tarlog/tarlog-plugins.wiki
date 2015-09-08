@@ -1,4 +1,4 @@
-[Source](http://code.google.com/p/tarlog-plugins/wiki/Compatibility)
+[Source](http://code.google.com/p/tarlog-plugins/wiki/Compatibility) by tarlog
 
 ### Version 1.4.2
 
