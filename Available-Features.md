@@ -2,7 +2,7 @@
 
 Copies the path of file or folder to the clipboard in Eclipse's Package Explorer/Navigator.
 
-## Change Font Size
+### Change Font Size
 
 Changes the fonts size using shortcuts: Ctrl++ and Ctrl+-
 
