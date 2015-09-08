@@ -1,3 +1,5 @@
+[Source](http://code.google.com/p/tarlog-plugins/wiki/AvailableFeatures) by tarlog
+
 ### Copy Path
 
 Copies the path of file or folder to the clipboard in Eclipse's Package Explorer/Navigator.
