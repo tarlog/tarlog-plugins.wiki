@@ -14,6 +14,7 @@ To Configure Open Shell and Open Explorer commands in the Eclipse-Menu Window > 
 
     /usr/bin/nohup nautilus   {0} &
 
+
 # Using the plugin on Mac OSX
 
 ### Open Shell Command
@@ -22,3 +23,12 @@ To Configure Open Shell and Open Explorer commands in the Eclipse-Menu Window > 
 
 ### Open Explorer Command
     open {0}
+
+
+# Using the plugin with Cygwin on Windows
+
+### Open Shell Command
+
+    <CygwinRoot>\bin\mintty.exe /bin/env CHERE_INVOKING=1 /bin/bash -l
+
+where \<CygwinRoot\> is the Root Directory for Cygwin (e.g., `C:\cygwin64`)
